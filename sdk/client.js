@@ -56,7 +56,6 @@ const ERROR_NAMES = {
 
 export const verdictLabel = (code) => {
   if (code === 0) return 'ALLOW';
-  if (code === 10) return 'NEEDS_OWNER_APPROVAL';
   return ERROR_NAMES[code] ?? `UNKNOWN_${code}`;
 };
 

@@ -2,7 +2,7 @@
 
 use super::*;
 use soroban_sdk::{
-    contract, contractimpl,
+    contract, contractimpl, symbol_short,
     testutils::{Address as _, Ledger},
     token::{StellarAssetClient, TokenClient},
     Env, Vec,
@@ -50,7 +50,7 @@ struct Ctx {
     oracle: Address,
 }
 
-fn policy(env: &Env, per_tx: i128, daily: i128, velocity: u32, merchants: Vec<Address>) -> Policy {
+fn policy(_env: &Env, per_tx: i128, daily: i128, velocity: u32, merchants: Vec<Address>) -> Policy {
     Policy {
         per_tx_cap: per_tx,
         daily_cap: daily,

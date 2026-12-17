@@ -8,7 +8,9 @@
     "test:contract": "cargo test --manifest-path contracts/Cargo.toml",
     "deploy": "node scripts/deploy.js",
     "demo": "node scripts/demo.js",
-    "build:web": "node scripts/build-web.js"
+    "build:web": "node scripts/build-web.js",
+    "verify": "node scripts/verify.js",
+    "check:oracle": "node scripts/check-oracle.js"
   },
   "dependencies": {
     "@stellar/stellar-sdk": "17.5.0"
