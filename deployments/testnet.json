@@ -1,0 +1,68 @@
+{
+  "network": "testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "explorer": "https://stellar.expert/explorer/testnet",
+  "contractId": "CDTTXQZAKGMOBAD6DUP32ZZRPGGISS6XLATNYWJOWZKLALCSORVI54GT",
+  "wasmHash": "786afb789ae7e08e4e9df1af3b671177e22f903c894e6a6376471c0aeafac172",
+  "wasmBytes": 43219,
+  "deploySalt": "f38ca5443ebfaf1e0498443cb93c749e1ac7fd9df32ebae3dab4a7f23c824c7e",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "oracle": {
+    "provider": "Reflector (SEP-40 CEX/DEX pulse)",
+    "contractId": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+    "asset": "XLM"
+  },
+  "accounts": {
+    "owner": "GCVJKJ5DP6E62ZKH2RR2AENSZSTJRYYCCCUQNCT3OQ3SH5JGGJ46CJHW",
+    "agent": "GA5GIE4UB2PNQZPFIEULZ3ZFVCFD5PCTLVR4PZ2Z47ACS2KJVCKVQ6WR",
+    "merchantA": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+    "merchantB": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+    "merchantC": "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3"
+  },
+  "policy": {
+    "perTxCapMicroUsd": 600000,
+    "dailyCapMicroUsd": 2000000,
+    "softRatioBp": 8000,
+    "velocityMax": 3,
+    "maxPriceAgeSecs": 900
+  },
+  "depositXlm": 200,
+  "txs": {
+    "upload": "ec3d1ea2ea062f951c189ec4b001fefc504024999b7b8d100a5a9065cd6f32d6",
+    "deploy": "92a8d5e027b02f222297f614abbf0aa04919e34363513b3e71900ee5137e63b1",
+    "initialize": "9c9848418a136a051ea6ebab9949c9083474319752ff45de18de840676a0cc29",
+    "set_agent": "4c7802df41df6c377e0b8672d358317a74f18be88ff93e41d61f41347d227690",
+    "set_policy": "d22abfcbe2f10b5cab6e282b6a9e4ced81c5ae7af64c1d5204810518adaf045a",
+    "deposit": "5cce85acb315a8648c3352469999e3630e4754c69b99d9bbbbf06e3b879ce4b9"
+  },
+  "deployedAt": "2026-12-17T05:09:00.668Z",
+  "snapshot": {
+    "agent": "GA5GIE4UB2PNQZPFIEULZ3ZFVCFD5PCTLVR4PZ2Z47ACS2KJVCKVQ6WR",
+    "now": "1797484139",
+    "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+    "oracle_ok": true,
+    "owner": "GCVJKJ5DP6E62ZKH2RR2AENSZSTJRYYCCCUQNCT3OQ3SH5JGGJ46CJHW",
+    "policy": {
+      "daily_cap": "2000000",
+      "expiry": "0",
+      "max_price_age": "900",
+      "merchants": [
+        "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+        "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+        "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3"
+      ],
+      "paused": false,
+      "per_tx_cap": "600000",
+      "soft_ratio_bp": 8000,
+      "velocity_max": 3
+    },
+    "price": "11562058683901",
+    "price_timestamp": "1797483900",
+    "receipt_count": "0",
+    "spent_24h": "0",
+    "spent_total": "0",
+    "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "vault_balance": "2000000000"
+  }
+}

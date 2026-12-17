@@ -1,0 +1,11 @@
+# dependencies & build output
+node_modules/
+contracts/target/
+web/config.js
+
+# local testnet keys — never commit signing keys
+.keys/
+
+# misc
+.DS_Store
+*.log

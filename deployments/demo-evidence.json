@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-12-17T05:09:40.652Z",
+  "network": "testnet",
+  "contractId": "CDTTXQZAKGMOBAD6DUP32ZZRPGGISS6XLATNYWJOWZKLALCSORVI54GT",
+  "accounts": {
+    "owner": "GCVJKJ5DP6E62ZKH2RR2AENSZSTJRYYCCCUQNCT3OQ3SH5JGGJ46CJHW",
+    "agent": "GA5GIE4UB2PNQZPFIEULZ3ZFVCFD5PCTLVR4PZ2Z47ACS2KJVCKVQ6WR",
+    "merchantA": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+    "merchantB": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+    "merchantC": "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3"
+  },
+  "steps": [
+    {
+      "label": "GPU minutes for the nightly batch",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "400000",
+      "stroops": "34595915",
+      "memo": "A-1042",
+      "merchant": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+      "receiptId": 1,
+      "hash": "6358e2240972d028012954f2ce65fd893581a0842b0eba32b7acb00ac5c8041e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/6358e2240972d028012954f2ce65fd893581a0842b0eba32b7acb00ac5c8041e"
+    },
+    {
+      "label": "API call bundle",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "400000",
+      "stroops": "34595915",
+      "memo": "A-1043",
+      "merchant": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+      "receiptId": 2,
+      "hash": "6c9005cd2ea0c341ec1b99048c97931656e0d61bc877e92dc3fa646baf04f813",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/6c9005cd2ea0c341ec1b99048c97931656e0d61bc877e92dc3fa646baf04f813"
+    },
+    {
+      "label": "Storage egress (1/3)",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "50000",
+      "stroops": "4324489",
+      "memo": "B-2201",
+      "merchant": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+      "receiptId": 3,
+      "hash": "de619c250311ae071a9879711f30d6d361e53e3e635583f5fe2c98cdb7cadfde",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/de619c250311ae071a9879711f30d6d361e53e3e635583f5fe2c98cdb7cadfde"
+    },
+    {
+      "label": "Storage egress (2/3)",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "50000",
+      "stroops": "4324489",
+      "memo": "B-2202",
+      "merchant": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+      "receiptId": 4,
+      "hash": "38c818a2bd24590e2474f4c751afc5760ad0e0d8d28209cbdb4eb7e6a42e95ee",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/38c818a2bd24590e2474f4c751afc5760ad0e0d8d28209cbdb4eb7e6a42e95ee"
+    },
+    {
+      "label": "Storage egress (3/3)",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "50000",
+      "stroops": "4324489",
+      "memo": "B-2203",
+      "merchant": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+      "receiptId": 5,
+      "hash": "f43d54b6f68b7178de1ebd8fbb3441c668b04cc8b85f6612da28321a4264420d",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/f43d54b6f68b7178de1ebd8fbb3441c668b04cc8b85f6612da28321a4264420d"
+    },
+    {
+      "label": "Data enrichment (merchant C)",
+      "outcome": "ALLOW",
+      "verdict": "ALLOW",
+      "usdMicroUsd": "500000",
+      "stroops": "43244893",
+      "memo": "C-3301",
+      "merchant": "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3",
+      "receiptId": 6,
+      "hash": "688bf5faf9bae30d5ca74616c78d930f10fe51b9f61b3142d75747e4735b6736",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/688bf5faf9bae30d5ca74616c78d930f10fe51b9f61b3142d75747e4735b6736"
+    },
+    {
+      "label": "Over the per-payment cap ($0.60)",
+      "outcome": "DENY",
+      "expected": "OverPerTxCap",
+      "verdict": "OverPerTxCap",
+      "matched": true,
+      "usdMicroUsd": "900000",
+      "stroops": "77840808",
+      "memo": "A-9999",
+      "merchant": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+      "hash": null,
+      "explorer": null,
+      "simulatedError": "HostError: Error(Contract, #8)"
+    },
+    {
+      "label": "Merchant that is not on the allow-list",
+      "outcome": "DENY",
+      "expected": "MerchantNotAllowed",
+      "verdict": "MerchantNotAllowed",
+      "matched": true,
+      "usdMicroUsd": "100000",
+      "stroops": "8648978",
+      "memo": "X-0001",
+      "merchant": "GCIKOQVVKNG6UW3BLHQUT42OYXRMYHXRGRKVT2N2UGNKZJXZ3PSPEDSA",
+      "hash": null,
+      "explorer": null,
+      "simulatedError": "HostError: Error(Contract, #6)"
+    },
+    {
+      "label": "Velocity: 4th payment to merchant B inside one hour",
+      "outcome": "DENY",
+      "expected": "VelocityLimit",
+      "verdict": "VelocityLimit",
+      "matched": true,
+      "usdMicroUsd": "50000",
+      "stroops": "4324489",
+      "memo": "B-2204",
+      "merchant": "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+      "hash": null,
+      "explorer": null,
+      "simulatedError": "HostError: Error(Contract, #11)"
+    },
+    {
+      "label": "Crossing the 80% soft line without the owner",
+      "outcome": "DENY",
+      "expected": "NeedsOwnerApproval",
+      "verdict": "NEEDS_OWNER_APPROVAL",
+      "matched": false,
+      "usdMicroUsd": "200000",
+      "stroops": "17297957",
+      "memo": "C-3302",
+      "merchant": "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3",
+      "hash": null,
+      "explorer": null,
+      "simulatedError": "HostError: Error(Contract, #10)"
+    },
+    {
+      "label": "Over the soft line, co-signed by the owner",
+      "outcome": "ALLOW",
+      "verdict": "OWNER_APPROVED",
+      "usdMicroUsd": "200000",
+      "stroops": "17297957",
+      "memo": "C-3302-owner-approved",
+      "merchant": "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3",
+      "receiptId": 7,
+      "hash": "ddbcd67e89cb6c9d0c837d1ddf300ef97da68c03727e71a14b3b82693f4f38aa",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/ddbcd67e89cb6c9d0c837d1ddf300ef97da68c03727e71a14b3b82693f4f38aa"
+    },
+    {
+      "label": "One more payment past the daily cap",
+      "outcome": "DENY",
+      "expected": "OverDailyCap",
+      "verdict": "OverDailyCap",
+      "matched": true,
+      "usdMicroUsd": "450007",
+      "stroops": "38921009",
+      "memo": "A-1044",
+      "merchant": "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+      "hash": null,
+      "explorer": null,
+      "simulatedError": "HostError: Error(Contract, #9)"
+    },
+    {
+      "label": "Owner withdraws 0.5 XLM",
+      "outcome": "ALLOW",
+      "hash": "3b188caca8a8becfc888b6730b906c9eaceba08a4ab59f6966815d49977c3bda",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/3b188caca8a8becfc888b6730b906c9eaceba08a4ab59f6966815d49977c3bda"
+    },
+    {
+      "label": "Agent tries to withdraw from the vault",
+      "outcome": "DENY",
+      "expected": "Unauthorized",
+      "verdict": "Unauthorized",
+      "matched": true,
+      "hash": null,
+      "simulatedError": "HostError: Error(Contract, #3)"
+    }
+  ],
+  "finalSnapshot": {
+    "agent": "GA5GIE4UB2PNQZPFIEULZ3ZFVCFD5PCTLVR4PZ2Z47ACS2KJVCKVQ6WR",
+    "now": "1797484179",
+    "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+    "oracle_ok": true,
+    "owner": "GCVJKJ5DP6E62ZKH2RR2AENSZSTJRYYCCCUQNCT3OQ3SH5JGGJ46CJHW",
+    "policy": {
+      "daily_cap": "2000000",
+      "expiry": "0",
+      "max_price_age": "900",
+      "merchants": [
+        "GCWOGRALNHSQ5ICHE2R3I6LRDOQONEW7N77QORY3K4PBY2PHMRX7PRYT",
+        "GCZBZQSGD47DHRSTQMXCUQ4JX4GL23UCYOD4NTHO2M7RP5QMWH5VAWPU",
+        "GAIENMYLDXWCI5K4Z6QDRFVXJGLJ6SQOJ3VPP46M5OO6NPOSOY4IEJR3"
+      ],
+      "paused": false,
+      "per_tx_cap": "600000",
+      "soft_ratio_bp": 8000,
+      "velocity_max": 3
+    },
+    "price": "11562058683901",
+    "price_timestamp": "1797483900",
+    "receipt_count": "7",
+    "spent_24h": "1649993",
+    "spent_total": "1649993",
+    "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "vault_balance": "1852291853"
+  },
+  "receipts": 7
+}

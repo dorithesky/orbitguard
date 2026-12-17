@@ -1,0 +1,19 @@
+{
+  "name": "orbitguard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "cargo build --manifest-path contracts/Cargo.toml --target wasm32-unknown-unknown --release",
+    "test:contract": "cargo test --manifest-path contracts/Cargo.toml",
+    "deploy": "node scripts/deploy.js",
+    "demo": "node scripts/demo.js",
+    "build:web": "node scripts/build-web.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

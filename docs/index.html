@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OrbitGuard — spend policy for agent wallets on Stellar</title>
+    <meta
+      name="description"
+      content="A live view of an on-chain Stellar spend policy: an AI agent pays allow-listed merchants under USD caps enforced by a Soroban contract."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0c07a' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23f0c07a'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="masthead">
+      <div class="wordmark">
+        <svg viewBox="0 0 32 32" class="mark" aria-hidden="true">
+          <circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+          <ellipse cx="16" cy="16" rx="14.5" ry="5.2" fill="none" stroke="currentColor" stroke-width="0.9" transform="rotate(-18 16 16)" />
+          <circle cx="16" cy="16" r="2.4" fill="currentColor" />
+        </svg>
+        <span>OrbitGuard</span>
+      </div>
+      <p class="tagline">
+        A spending policy for AI agent wallets — caps, allow-lists and owner co-signing enforced by a Soroban contract on
+        Stellar. This page reads the contract directly.
+      </p>
+      <div class="status" id="status"><span class="dot" id="status-dot"></span><span id="status-text">connecting…</span></div>
+    </header>
+
+    <main>
+      <section class="grid metrics" aria-label="Vault state">
+        <article class="tile">
+          <h2>Vault balance</h2>
+          <p class="value"><span id="vault-xlm">—</span><small>XLM</small></p>
+          <p class="sub" id="vault-usd">—</p>
+        </article>
+        <article class="tile wide">
+          <h2>Rolling 24h spend</h2>
+          <p class="value"><span id="spent-usd">—</span><small>of <span id="daily-usd">—</span></small></p>
+          <div class="bar" role="img" aria-label="spend against the daily cap">
+            <div class="bar-fill" id="spend-bar"></div>
+            <div class="bar-soft" id="soft-marker" title="owner co-sign line"></div>
+          </div>
+          <p class="sub" id="spend-note">—</p>
+        </article>
+        <article class="tile">
+          <h2>XLM / USD oracle</h2>
+          <p class="value">$<span id="price">—</span></p>
+          <p class="sub" id="price-note">Reflector SEP-40</p>
+        </article>
+        <article class="tile">
+          <h2>Settled payments</h2>
+          <p class="value"><span id="receipt-count">—</span></p>
+          <p class="sub" id="total-note">—</p>
+        </article>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <h2 class="panel-title">Policy in force</h2>
+          <dl class="rules" id="rules"></dl>
+          <div class="parties">
+            <h3>Parties</h3>
+            <ul id="parties"></ul>
+          </div>
+        </article>
+
+        <article class="panel">
+          <h2 class="panel-title">Dry run</h2>
+          <p class="hint">Ask the contract what it would do with a payment. Read-only simulation — nothing is signed or spent.</p>
+          <form id="preview-form">
+            <label>
+              Merchant
+              <select id="merchant-select"></select>
+            </label>
+            <label>
+              Amount (USD)
+              <input id="amount-input" type="number" min="0.01" step="0.01" value="0.30" inputmode="decimal" />
+            </label>
+            <button type="submit">Check against policy</button>
+          </form>
+          <div class="verdict empty" id="verdict">
+            <p class="verdict-title">No check yet</p>
+            <p class="verdict-detail">Pick a merchant and an amount.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel receipts-panel">
+        <div class="panel-head">
+          <h2 class="panel-title">On-chain receipts</h2>
+          <p class="hint" id="receipts-hint">newest first</p>
+        </div>
+        <div class="table-wrap">
+          <table class="receipts">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Invoice</th>
+                <th>Merchant</th>
+                <th class="num">USD</th>
+                <th class="num">XLM</th>
+                <th>When</th>
+                <th>Approval</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="receipts-body">
+              <tr><td colspan="8" class="empty-row">loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel contract-panel">
+        <h2 class="panel-title">Contract</h2>
+        <p class="mono" id="contract-id">—</p>
+        <p class="links">
+          <a id="link-contract" href="#" target="_blank" rel="noreferrer">stellar.expert ↗</a>
+          <a id="link-repo" href="#" target="_blank" rel="noreferrer">source ↗</a>
+          <span id="wasm-note" class="muted"></span>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        OrbitGuard — Stellar Testnet. Data read live from
+        <span class="mono">soroban-testnet.stellar.org</span>; refreshed <span id="refreshed">—</span>.
+      </p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
