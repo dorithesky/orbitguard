@@ -5,6 +5,8 @@ limits and owner co-signing are enforced by a Soroban contract, so an agent key
 that leaks — or an agent that goes off-script — cannot spend past the rules the
 treasury owner set.
 
+Entry for **Stellar Hacks: Full Orbit** ([BUIDL](https://dorahacks.io/build/55088), submitted 2026-12-17).
+
 - Live dashboard (reads the contract over Soroban RPC): **https://dorithesky.github.io/orbitguard/**
 - Contract on Testnet: [`CC76G3S7BYQJN5A4ZDKMAF52LHNR3WLUVHLNWEAOYMBQ3JLUEJZXT2I5`](https://stellar.expert/explorer/testnet/contract/CC76G3S7BYQJN5A4ZDKMAF52LHNR3WLUVHLNWEAOYMBQ3JLUEJZXT2I5)
 - Demo evidence (every hash below, machine-readable): [`deployments/demo-evidence.json`](deployments/demo-evidence.json)
